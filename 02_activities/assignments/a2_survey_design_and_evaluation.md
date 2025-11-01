@@ -40,30 +40,85 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+To identify reasons why entry and lower level employees are leaving the company and to prioritize changes management can make to improve retention and job satisfaction. The survey aims to measure satisfaction with pay, workload, career growth, management, workplace culture, training, and external/ personal reasons for leaving so that targeted interventions can be designed.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+-Target population: All current and recent (left within last 12 months) entry and lower level employees at the company (non-managerial roles).
+-Sampling frame: HR personnel records / payroll list containing all employees and recent separations in those job levels (email addresses, job level, department, hire/leave dates). Includes current employees and those with a termination date within the last 12 months.
+-Sampling units: Individual employees.
+-Observational units: Individual responses.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+Instructions: "Answer based on your most recent experience at [Company]. If you left within the last 12 months, answer thinking about the job you most recently held at the company. If you still work here, answer thinking about your current role."
+
+1. Employment status (single choice)
+- I currently work at [Company] in an entry / lower-level (non-manager) role.
+- I left [Company] within the last 12 months (entry / lower-level role).
+
+2. Primary reason for leaving or thinking about leaving (single choice)
+- Compensation (salary/benefits)
+- Lack of career advancement / promotion opportunities
+- Workload / excessive hours / burnout
+- Poor supervision or management style
+- Company culture / team fit
+- Better opportunity elsewhere (e.g., different company/industry)
+- Personal reasons (family, relocation, schooling, health)
+- Other (please specify)
+
+3. Rate your satisfaction (1–5) with the following while in your role (matrix)
+- Pay/benefits
+- Opportunities for promotion/career development
+- Quality of supervision/management
+- Workload and work–life balance
+- Training and onboarding
+- Recognition for good work
+(Scale: 1 = Very dissatisfied, 2 = Dissatisfied, 3 = Neutral, 4 = Satisfied, 5 = Very satisfied)
+
+4. Did you receive a formal performance review in the last 12 months? (single choice)
+- Yes
+- No
+
+5. If you answered “Dissatisfied” or “Very dissatisfied” to any items in Q3, which one issue mattered most? (single choice / conditional)
+- Compensation
+- Promotion / career path
+- Management / supervision
+- Workload / hours
+- Training / skills development
+- Team / culture
+- Other (specify) 
+
+6. Which of the following changes would have most likely influenced you to stay or be more satisfied? (select up to 2)
+- Higher base pay or better benefits
+- Clear promotion path and development plan
+- Better manager training / change in supervision
+- More flexible hours / remote work options
+- Reduced workload or more staffing support
+- Improved onboarding and training
+- Better recognition / rewards
+- No change would have influenced me
+- Other (specify)
+
+7. Estimate how long you planned to stay when you accepted your role (single choice)
+- < 6 months
+- 6–12 months
+- 1–2 years
+- 2–5 years
+- Long-term
+
+8. Would you recommend [Company] as an employer to a friend looking for a similar job? (single choice)
+- Definitely yes
+- Probably yes
+- Not sure
+- Probably not
+- Definitely not
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +126,32 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+Sample type: Stratified probability sample with stratification at the province / census metropolitan area (CMA) level (27 strata total), and a designed rejective sampling approach to oversample volunteers.
+
+Sample size: A field sample of approximately 50,000 units was used. About 40,000 invitation letters to the electronic questionnaire were sent and a completion of ~24,000 questionnaires was expected (the documentation reports these operational sample figures). The final overall response rate was 41.9%. 
+
+Target population: All persons 15 years of age and older living in the 10 provinces of Canada (excludes full-time residents of institutions and excludes the territories). Respondents must be non-institutionalized persons aged 15+. 
+
+Sampling frame: The frame combined landline and cellular telephone numbers obtained from the Census and administrative/billing sources linked to Statistics Canada’s dwelling frame. Records on the frame are groups of telephone numbers associated with addresses; this improved household coverage compared to older random-digit-dialing frames. 
+
+Survey mode: Mixed mode: Electronic self-completed questionnaire (online) and CATI (computer-assisted telephone interviewing). Respondents were offered English or French; no proxy responses allowed. 
+
+Timeline: September 4, 2018 – December 28, 2018. 
+
+Response rate: Overall response rate = 41.9% (as reported in the methodology). 
+
+Weights: A person-level weight WGHT_PER is provided on the microdata for estimating numbers of persons in the target population. Weights were adjusted to account for the rejective sampling approach (re-weighting non-volunteer respondents who were not sub-sampled) and to align weighted income distributions with the 2017 Canadian Income Survey by province. Bootstrap weights were also provided for design-based variance estimation. 
+
+Data processing: Extensive automated and manual edits (flow edits, range checks) were applied via the CATI system and head-office processing. Family and relationship consistency checks were run. Processing used SSPE generalized processing utilities with standard quality-control workflows. 
+
+Cleaning, imputation, etc.: Item nonresponse was primarily handled with donor imputation (nearest-donor selected via a score function). When donor imputation was not possible, mean imputation among donor pools was used. Imputation occurred in multiple steps (income imputation, formal volunteering variables, informal volunteering, donation variables, etc.). Income question responses were partially replaced by linkage to tax records: personal income was obtained through linkage to 2017 T1FF for 81.9% of respondents; family income was obtained for 81.7%. Missing income for others was imputed. 
+
+Sources of error:
+- Sampling error: inherent to probability sampling; design-based variance estimation was provided via bootstrap weights.
+- Coverage error: households without telephones or not on the linked frame may be excluded.
+- Processing error: possible but minimized via automated edits, CATI flow checks, and head-office review.
+
+Limitations / known biases: Low overall response rate (41.9%) raises risk of nonresponse bias despite weighting adjustments.
 ```
 
 ## Rubric
